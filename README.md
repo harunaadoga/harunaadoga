@@ -1,16 +1,67 @@
-## Hi there 👋
-## Welcome to my GitHub page! 
-<!--
-**harunaadoga/harunaadoga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Haruna Adoga
 
-Here are some ideas to get you started:
+![Technical Leadership](https://img.shields.io/badge/Technical_Leadership-6366f1?style=flat-square&logoColor=white)
+![Platforms Manager](https://img.shields.io/badge/Platforms_Manager-0369a1?style=flat-square&logoColor=white)
+![Solution Design](https://img.shields.io/badge/Solution_Design-0ea5e9?style=flat-square&logoColor=white)
+![ITIL](https://img.shields.io/badge/ITIL-7c3aed?style=flat-square&logoColor=white)
+![Training & Mentoring](https://img.shields.io/badge/Training_%26_Mentoring-059669?style=flat-square&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design, automate and operate entire platforms: data centre to public cloud, bare-metal HPC to containerised workloads, storage to networks, IaC to observability. End-to-end ownership of the stack.
+
+Security built in, not bolted on.
+
+Experienced working with vendors and stakeholders to deliver at scale.
+
+---
+
+## Tech Stack
+
+**Platform & Infrastructure**
+
+![HPC](https://img.shields.io/badge/HPC_/_Research-0369a1?style=flat-square&logoColor=white)
+![GPU Infrastructure](https://img.shields.io/badge/GPU_Infrastructure-76b900?style=flat-square&logo=nvidia&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack_Private_Cloud-ED1944?style=flat-square&logo=openstack&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Data Centre](https://img.shields.io/badge/Data_Centre_Operations-475569?style=flat-square&logoColor=white)
+![Slurm](https://img.shields.io/badge/Slurm-2563eb?style=flat-square&logoColor=white)
+![NetBox](https://img.shields.io/badge/NetBox-0D6EFD?style=flat-square&logoColor=white)
+
+**Engineering**
+
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=flat-square&logoColor=white)
+![Lustre](https://img.shields.io/badge/Lustre-2563eb?style=flat-square&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Cumulus](https://img.shields.io/badge/Cumulus-3D94D2?style=flat-square&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_(RHCSA)-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![Security](https://img.shields.io/badge/Security-dc2626?style=flat-square&logo=springsecurity&logoColor=white)
+
+---
+
+## GitHub Stats
+
+<p align="left">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=harunaadoga&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harunaadoga&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=harunaadoga&theme=github-dark&hide_border=true" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harunaadoga&theme=github-compact&hide_border=true" />
+</p>
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haruna-a-72865517/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@harunaadoga)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/harunaadoga)

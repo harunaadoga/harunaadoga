@@ -54,10 +54,6 @@ Experienced working with vendors and stakeholders to deliver at scale.
   <img src="https://streak-stats.demolab.com?user=harunaadoga&theme=github-dark&hide_border=true" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harunaadoga&theme=github-compact&hide_border=true" />
-</p>
-
 ---
 
 ## Connect

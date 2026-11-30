@@ -1,4 +1,4 @@
-# Haruna Adoga
+# I build the platforms others build on.
 
 ![Technical Leadership](https://img.shields.io/badge/Technical_Leadership-6366f1?style=flat-square&logoColor=white)
 ![Platforms Manager](https://img.shields.io/badge/Platforms_Manager-0369a1?style=flat-square&logoColor=white)

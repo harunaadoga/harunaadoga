@@ -1,4 +1,4 @@
-# I build the platforms others build on.
+### I build the platforms others build on.
 
 ![Technical Leadership](https://img.shields.io/badge/Technical_Leadership-6366f1?style=flat-square&logoColor=white)
 ![Platforms Manager](https://img.shields.io/badge/Platforms_Manager-0369a1?style=flat-square&logoColor=white)
@@ -44,11 +44,6 @@ Experienced working with vendors and stakeholders to deliver at scale.
 ---
 
 ## GitHub Stats
-
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=harunaadoga&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harunaadoga&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
-</p>
 
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=harunaadoga&theme=github-dark&hide_border=true" />
